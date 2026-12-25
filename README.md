@@ -1,5 +1,5 @@
 
-#### # 2023 Retail Sales Analysis
+####  2023 Retail Sales Analysis
 
 An exploratory analysis of retail transaction data
 using Python to understand sales performance,
